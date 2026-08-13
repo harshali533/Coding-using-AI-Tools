@@ -1,0 +1,59 @@
+.form-title {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.table-title {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+
+/* Edit Button */
+
+.editBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.editBtn:hover {
+  background-color: #0056b3;
+}
+
+
+/* Delete Button */
+
+.deleteBtn {
+  background-color: #dc143c;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background-color: #b01030;
+}
+
+
+/* Cancel Button */
+
+.cancelBtn {
+  background-color: #777;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background-color: #555;
+}
